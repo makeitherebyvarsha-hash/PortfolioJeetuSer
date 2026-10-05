@@ -661,14 +661,14 @@ export default function HomePage({ projects }: HomePageProps) {
             <div className="mih-hero-copy">
               <h2 className="mih-hero-sub">Attention is a currency.</h2>
               <p className="mih-hero-p">
-                At <strong>Make It Here</strong>, the idea is to allow the
-                currency of attention for your brand. Attention that&apos;s not
+                At Make It Here, the idea is to allow the
+                currency of attention for your brand.<br/>Attention that&apos;s not
                 defined by timesheets nor divided across 50 brands, with 20
                 people servicing it; but none championing it.
               </p>
               <p className="mih-hero-p">
                 Make It Here delivers a handmade experience for brands
-                that&apos;s created by carefully chosen like-minded Creatives,
+                that&apos;s created by<br/>carefully chosen like-minded Creatives,
                 Strategists, Account Management, Design and Production
                 specialists.
               </p>
@@ -680,7 +680,7 @@ export default function HomePage({ projects }: HomePageProps) {
                 A brand becomes how it repeatedly shows up.
               </p>
               <p className="mih-hero-p">
-                <strong>Make It Here</strong> is here to help brands show up in
+                Make It Here is here to help brands show up in
                 their Sunday-best. Even on a Monday.
               </p>
               <p className="mih-hero-p">
@@ -689,7 +689,7 @@ export default function HomePage({ projects }: HomePageProps) {
               </p>
               <p className="mih-hero-p">
                 So if you have a brand you really want to build or nurture-{" "}
-                <strong className="mih-hero-signoff">Make It Here.</strong>
+                Make It Here.
               </p>
             </div>
             <div className="mih-hero-actions">
