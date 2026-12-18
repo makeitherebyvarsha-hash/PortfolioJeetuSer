@@ -968,6 +968,20 @@ export default function HomePage({ projects }: HomePageProps) {
                 <h3 className="mih-service-title">{title}</h3>
               </div>
             ))}
+            <div className="mih-service-card">
+              <div className="mih-service-no">11</div>
+              <h3 className="mih-service-title">Brand Crèche</h3>
+              <p style={{ fontSize: "0.9rem", lineHeight: 1.6, margin: 0 }}>
+                For young brands that haven’t spoken their first words yet. We help you figure out what to say, how to look and where to show up, from your first pack to your first campaign.
+              </p>
+            </div>
+            <div className="mih-service-card">
+              <div className="mih-service-no">12</div>
+              <h3 className="mih-service-title">Will It Make It Here?</h3>
+              <p style={{ fontSize: "0.9rem", lineHeight: 1.6, margin: 0 }}>
+                The brand won you over in the pitch room. Will it win anyone over at the shelf? We help venture capitalists assess what would make a customer pick one brand over another.
+              </p>
+            </div>
           </div>
         </div>
       </section>
