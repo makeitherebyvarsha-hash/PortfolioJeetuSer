@@ -1,4 +1,4 @@
-export const ABOUT_PHOTO = "/varsha-portrait.jpg";
+export const ABOUT_PHOTO = "/varsha-about-portrait.jpg";
 
 export const SHOWREEL_URL = "https://www.youtube.com/watch?v=OSSOWGKYsc4";
 
